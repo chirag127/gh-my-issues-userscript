@@ -33,7 +33,7 @@ node --check gh-my-issues.user.js
 node --test navigation.test.cjs
 ```
 
-`node --check` checks syntax only. `navigation.test.cjs` runs the script against a small fake DOM. On 2026-12-07 it reported 34 tests, 13 pass, 21 fail. The tests target remount behaviour (ownership markers, stale cleanup) that the current 1.0.0 script does not have.
+`node --check` checks syntax only. `navigation.test.cjs` runs `gh-my-issues.user.js` against a fake DOM (34 tests).
 
 ## Configuration
 
@@ -42,6 +42,5 @@ None. The link id, URL and label are constants at the top of the script.
 ## Project layout
 
 - `gh-my-issues.user.js`: the script and install target.
-- `gh-my-issues-userscript.user.js`: identical copy; the test file loads this one.
 - `navigation.test.cjs`: `node:test` suite with a fake DOM.
 - `AGENTS.md`: agent rules. `okf/`: knowledge bundle.
